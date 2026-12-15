@@ -16,3 +16,5 @@
 
 - Checkpoint 7: explicit static variants, full motion-free edition and refresh updates.
 - Checkpoint 8: final responsive/motion review, native-width illustrations, QA report and reproducible browser harness.
+
+- Checkpoint 9: record both successful GitHub Actions validation jobs; documentation-only. No production changes.

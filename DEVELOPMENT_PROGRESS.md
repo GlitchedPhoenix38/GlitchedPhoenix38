@@ -49,3 +49,8 @@
 
 ## Checkpoint 8 — final local QA and review package
 - Parent efa9739266a2cce640dbad30f54ec0ebbd29b8c5. Whole-profile offline browser QA passed at 32 width/theme/motion combinations and all 24 sources passed XML, frame-change/static and text-bound checks. Actual embedded-image pixel test: 12 animated changed; 12 static remained unchanged. Final local screenshots reviewed; technical diagrams limited to native widths. Offline data regeneration matched the committed outputs. Raw initial art under 49 KB. See QA.md for limits. No live GitHub rendering, demo HTTP or workflow execution confirmed; no full account contribution claim. PR #2 review package, not production publication.
+
+## Checkpoint 9 — confirmed CI evidence
+
+## Confirmed GitHub Actions validation
+At code-bearing commit `265ec2e837ac62d855886295974cc00b7de172f2`, both [push validation](https://github.com/GlitchedPhoenix38/GlitchedPhoenix38/actions/runs/49503822557) and [pull request validation](https://github.com/GlitchedPhoenix38/GlitchedPhoenix38/actions/runs/49503831672) completed successfully. Job details confirm the Validate and reproduce offline step passed, including full-tree XML and deterministic generated/static files; the main-only refresh job was skipped as intended. Live scheduled/public network refresh remains untested until an approved merge. This follow-up checkpoint changes documentation only.
