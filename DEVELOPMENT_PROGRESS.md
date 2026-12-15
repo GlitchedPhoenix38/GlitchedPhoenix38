@@ -24,3 +24,10 @@
 - Fetched seven public repos' author-filtered commit lists for 2026-11-15 to 2026-12-14: 18 matching entries, 3 active days. All seven responses below 100 entries; no truncation in initial snapshot.
 - Added generated skyline, accessible daily/repo tables, data snapshot, standard-library refresh script and validation script. Exact account-wide contribution data not available; no fake contribution numbers. Native GitHub calendar remains linked.
 - Next: validate generator, run browser/QA where possible, add approved-scope workflow on development branch, draft PR. No live automation yet.
+
+## Checkpoint 4 — QA and automation configuration
+- Parent efaa377c779b10fa6df80be224fd8ac6de1eb875.
+- Measured 10 local README image references and 43.5 KB initial raw image payload; all 14 new/prototype SVGs passed source checks.
+- Local Chromium tested actual hero variants and two project diagrams at eight viewports in two themes. Inspected screenshots, corrected voice line overlap. See QA.md.
+- Added read-only preview validation and daily/manual main-only refresh workflow. Pinned official checkout SHA verified against its Git commit metadata. Workflow execution not yet confirmed; no production merge.
+- Draft PR to be opened after checkpoint. Final GitHub playback, full visual audit and review remain open.

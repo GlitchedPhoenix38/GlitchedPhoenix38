@@ -14,3 +14,6 @@ No production changes. See ROLLBACK.md. Original assets and previous redesign fi
 
 ## Data art
 The animated skyline is a 30-day UTC snapshot of commit entries returned by the API for the seven named public repos, filtered by matching GitHub author and author date. The bar heights share a linear scale; zero days are baseline marks. The moving line reads across the days without altering the data. This is not a contribution-count or streak claim. Data and accessible tables are in data/. The generator uses anonymous public REST requests, stores only counts, validates before replacing files, and preserves the last published data on errors. No PAT needed. Run `python scripts/refresh_activity.py --offline` to reproduce and `python scripts/validate_profile.py` to validate.
+
+## Workflow and preview
+A daily 04:37 UTC refresh and manual dispatch are configured; only main may publish generated data. Development-branch pushes run read-only offline validation. The scheduled job is not active until an approved merge. The action is pinned to a verified actions/checkout commit (v4.2.2). See QA.md for source and local-browser evidence and remaining gates.

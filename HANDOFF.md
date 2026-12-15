@@ -21,3 +21,6 @@ Parent checkpoint: 0beceb0c7ca02396cc38518a22044c9189b80f43. Branch tip is the l
 
 ## Checkpoint 3
 Parent checkpoint: a553baa21733d6ee376c4dd53562620e31f1279c. Real public selected-repository activity snapshot committed, along with the standard-library scripts. Read data/PUBLIC-ACTIVITY.md for counts and date range. Use python scripts/refresh_activity.py --offline and python scripts/validate_profile.py from root. Future network refresh uses public REST, pagination, matching author and date; no tokens or private details stored. Workflow and QA remain open. Main and backups untouched.
+
+## Checkpoint 4
+Parent efaa377c779b10fa6df80be224fd8ac6de1eb875. Read QA.md for exact local tests and remaining checks. Daily workflow configured at .github/workflows/profile-artwork.yml: only main refresh can commit; preview job validates offline. If workflow upload or run is blocked, inspect permissions and record status, do not change production. Before final approval check actual GitHub branch preview at all widths, confirm remaining animations and demo URLs, ensure offline generator reproduces, and review contribution scope. Main and both backups must remain intact. Do not merge either PR without explicit approval.
