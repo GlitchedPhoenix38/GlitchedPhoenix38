@@ -1,0 +1,16 @@
+# Handoff — Glitched Phoenix ultimate profile
+
+Repository: https://github.com/GlitchedPhoenix38/GlitchedPhoenix38
+Production: main, audit SHA a816e24448e26d3479fcce2a558083a90a9d85fd.
+Development: design/phoenix-ultimate-v1. Starting parent: 0abeb4250e89814d73fb1d9465d1754620d5bc19. Read the current branch tip for latest SHA.
+Backups: backup/profile-before-rebirth and backup/profile-2026-12-15-1357-ist (both at original production SHA).
+Previous design: design/phoenix-rebirth, PR #1, leave unchanged.
+
+## Objective
+Create an original animated editorial profile focused on Abdullah's public projects; use AI as development tool, not aesthetic. No merge or deployment without explicit approval. Preserve every asset and branch. See ROLLBACK.md, DESIGN_RESEARCH.md, DEVELOPMENT_PROGRESS.md.
+
+## Current checkpoint
+Audit and reference source research done; no redesign assets added yet. Choose from three prototypes, favor an illustrated editorial direction. Next inspect source SVGs and project metadata; develop and validate assets, then commit checkpoint. Use native links, static meaningful frames and reduced-motion CSS; do not invent data or claim browser tests without performing them. For real stats use public-only data and document limitations. Scheduled actions run from default branch only after approved merge. Keep generated art separate. Update this file at each milestone and open draft PR, never merge.
+
+## Tests
+Check XML, reference paths, size, safe external links, inspect static and animated renders at specified widths and themes, confirm reduced motion; document any missing tests. Do not publish private information.
