@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="286" viewBox="0 0 200 143" role="img" aria-labelledby="name">
+<title id="name">Cursor Lab — Interactive motion</title>
+<defs>
+<clipPath id="bounds"><rect width="200" height="143" rx="6"/></clipPath>
+<radialGradient id="night"><stop offset="0.0" stop-color="#303c75"/><stop offset="0.5" stop-color="#151f45"/><stop offset="1.0" stop-color="#0c112a"/></radialGradient>
+<linearGradient id="mouse" x2="0" y2="100%"><stop offset="0.0" stop-color="#faffff"/><stop offset="0.5" stop-color="#b1f3ff"/><stop offset="1.0" stop-color="#57bfee"/></linearGradient>
+
+</defs>
+<style>
+
+.spin{transform-origin:100px 48px;animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cursor{animation:drag 5s ease-in-out infinite}
+@keyframes drag{0%,100%{transform:translate(-24px,8px)}50%{transform:translate(32px,-8px)}}
+@media (prefers-reduced-motion: reduce) { * {animation:none !important} }
+</style>
+<g clip-path="url(#bounds)">
+<path fill="url(#night)" d="M0 0h200v95h-200Z"/><g opacity=".55"><path fill="none" d="M4 0v95M16 0v95M28 0v95M40 0v95M52 0v95M64 0v95M76 0v95M88 0v95M100 0v95M112 0v95M124 0v95M136 0v95M148 0v95M160 0v95M172 0v95M184 0v95M196 0v95M0 0h200M0 12h200M0 24h200M0 36h200M0 48h200M0 60h200M0 72h200M0 84h200" stroke="#6b91bf" stroke-width=".45"/></g>
+<path fill="#47777a" d="M14 11h1v1h-1ZM131 46h1v1h-1ZM190 13h1v1h-1ZM147 83h1v1h-1ZM15 54h1v1h-1Z"/><path fill="#72c5b3" d="M64 77h1v1h-1ZM155 4h1v1h-1ZM108 67h1v1h-1ZM143 22h1v1h-1ZM59 3h1v1h-1ZM83 22h1v1h-1ZM131 86h1v1h-1ZM183 59h1v1h-1ZM124 84h1v1h-1ZM87 1h1v1h-1ZM69 75h1v1h-1ZM174 13h1v1h-1ZM68 31h1v1h-1Z"/><path fill="#ffcf83" d="M92 21h1v1h-1ZM185 65h1v1h-1ZM139 56h1v1h-1ZM9 3h1v1h-1ZM130 65h1v1h-1ZM114 53h1v1h-1ZM151 45h1v1h-1ZM128 65h1v1h-1ZM83 21h1v1h-1ZM197 61h1v1h-1Z"/><path fill="#ccfff4" d="M110 81h1v1h-1ZM119 40h1v1h-1ZM114 20h1v1h-1ZM125 35h1v1h-1ZM169 58h1v1h-1ZM89 72h1v1h-1ZM77 64h1v1h-1ZM79 26h1v1h-1Z"/><circle cx="100" cy="48" r="41" fill="none" stroke="#818afd" stroke-width=".8" stroke-dasharray="3 4"/><g transform="rotate(-17 100 48)"><ellipse cx="100" cy="48" rx="86" ry="24" fill="none" stroke="#8edbf7" stroke-width=".8" opacity=".6"/><circle cx="14" cy="48" r="2" fill="#96d8ff"/><circle cx="186" cy="48" r="2" fill="#d2ecff"/></g>
+<g class="spin"><circle cx="100" cy="7" r="3" fill="#fff4b5"/><circle cx="100" cy="89" r="2" fill="#9cfff9"/></g>
+<g class="cursor" opacity="0.34" style="animation-delay:-0.852s"><g transform="translate(75 34) scale(1)"><path fill="#d591ff" d="M0 0L7 42 16 31 25 46 32 41 22 27 36 25Z" stroke="#131a3e" stroke-linejoin="round" stroke-width="1.6"/></g>
+</g>
+<g class="cursor" opacity="0.45" style="animation-delay:-0.960s"><g transform="translate(79 32) scale(1)"><path fill="#be61f3" d="M0 0L7 42 16 31 25 46 32 41 22 27 36 25Z" stroke="#131a3e" stroke-linejoin="round" stroke-width="1.6"/></g>
+</g>
+<g class="cursor" opacity="0.56" style="animation-delay:-1.068s"><g transform="translate(83 30) scale(1)"><path fill="#a769fc" d="M0 0L7 42 16 31 25 46 32 41 22 27 36 25Z" stroke="#131a3e" stroke-linejoin="round" stroke-width="1.6"/></g>
+</g>
+<g class="cursor" opacity="0.67" style="animation-delay:-1.176s"><g transform="translate(87 28) scale(1)"><path fill="#8b81fa" d="M0 0L7 42 16 31 25 46 32 41 22 27 36 25Z" stroke="#131a3e" stroke-linejoin="round" stroke-width="1.6"/></g>
+</g>
+<g class="cursor" opacity="0.78" style="animation-delay:-1.284s"><g transform="translate(91 26) scale(1)"><path fill="#559ffe" d="M0 0L7 42 16 31 25 46 32 41 22 27 36 25Z" stroke="#131a3e" stroke-linejoin="round" stroke-width="1.6"/></g>
+</g>
+<g class="cursor" opacity="0.89" style="animation-delay:-1.392s"><g transform="translate(95 24) scale(1)"><path fill="#79eeff" d="M0 0L7 42 16 31 25 46 32 41 22 27 36 25Z" stroke="#131a3e" stroke-linejoin="round" stroke-width="1.6"/></g>
+</g>
+<g class="cursor" opacity="1.00" style="animation-delay:-1.500s"><g transform="translate(99 22) scale(1)"><path fill="url(#mouse)" d="M0 0L7 42 16 31 25 46 32 41 22 27 36 25Z" stroke="#131a3e" stroke-linejoin="round" stroke-width="1.6"/></g>
+</g>
+<g transform="translate(48 22) scale(1.2)"><path fill="#fff6c2" d="M0 -4L.8 -.8 4 0 .8 .8 0 4 -.8 .8 -4 0 -.8 -.8Z"/></g>
+<g transform="translate(157 65) scale(1)"><path fill="#fff6c2" d="M0 -4L.8 -.8 4 0 .8 .8 0 4 -.8 .8 -4 0 -.8 -.8Z"/></g>
+<g transform="translate(133 18) scale(0.7)"><path fill="#fff6c2" d="M0 -4L.8 -.8 4 0 .8 .8 0 4 -.8 .8 -4 0 -.8 -.8Z"/></g>
+<path fill="#101631" d="M0 94h200v49h-200Z"/><path fill="#a8ccff" d="M0 94h200v1h-200Z" opacity=".74"/><text font-family="Arial,Helvetica,sans-serif" x="12" y="116" font-size="16" font-weight="bold" fill="#f6fffc">Cursor Lab</text><text font-family="Consolas,monospace" x="12" y="133" font-size="10.5" font-weight="bold" fill="#a8ccff">Interactive motion</text><path fill="none" d="M175 116l11 -11m-10 0h10v10" stroke="#a8ccff" stroke-width="2.2"/>
+</g>
+</svg>
