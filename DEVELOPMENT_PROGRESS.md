@@ -37,3 +37,9 @@
 - Verified exact repository blob SHA for generator, input, regenerated SVG, accessible summary and corrected voice. Offline regeneration matched all committed data outputs byte-for-byte.
 - Retested hero selection, voice, cursor, skyline at 16 viewport/theme combinations and representative motion/reduced motion; inspected updated mobile screenshot.
 - No workflow run reported yet. Draft PR is for visual review, not approval to merge. Remaining QA listed in QA.md.
+
+## Checkpoint 6 — complete the project visual narrative
+- Previous tip 65727a684ed0d4fdb3c7a9aa17d4cf7980d63781.
+- Added TechPicks responsive editorial layout study and an animated shared-toolkit illustration of actual project relationships. Refined audio choreography, film transport timing, removed cropped off-canvas legacy labels from Meridian adaptation (original unchanged).
+- Selected project metadata now includes public primary language, stars and forks, refreshed using the same public REST requests. Snapshot checked 2026-12-15; no claims of skill proficiency or account-wide totals.
+- Expanded validator to verify internal hrefs, prototypes and accessible summary. Full local browser tests and final audit next; GitHub renderer and demo endpoints blocked by environment. PR #2 remains draft.

@@ -27,3 +27,6 @@ Parent efaa377c779b10fa6df80be224fd8ac6de1eb875. Read QA.md for exact local test
 
 ## Checkpoint 5
 Parent tip dd23220de2742e2cc8a1274f94898bff9687e6e9. Offline generator and representative local browser tests passed as detailed in QA.md. Draft review is the next step. GitHub renderer/playback for all sections, demo URL status and workflow runs are still unverified. Compare branch with main before merging and seek explicit approval. Do not delete backup or design branches.
+
+## Checkpoint 6
+Parent 65727a684ed0d4fdb3c7a9aa17d4cf7980d63781. Added remaining TechPicks illustration, toolkit map, refined motion and metadata ledger; all in assets/ultimate and data. The anonymous refresh will update the ledger as well as activity. Full browser test next. Current draft review: https://github.com/GlitchedPhoenix38/GlitchedPhoenix38/pull/2. Do not merge without explicit approval.

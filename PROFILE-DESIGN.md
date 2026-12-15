@@ -17,3 +17,7 @@ The animated skyline is a 30-day UTC snapshot of commit entries returned by the 
 
 ## Workflow and preview
 A daily 04:37 UTC refresh and manual dispatch are configured; only main may publish generated data. Development-branch pushes run read-only offline validation. The scheduled job is not active until an approved merge. The action is pinned to a verified actions/checkout commit (v4.2.2). See QA.md for source and local-browser evidence and remaining gates.
+
+
+## Final refinements
+TechPicks now has a compact responsive editorial layout study rather than another project dashboard. The shared-toolkit diagram shows project relationships, not fake skill scores. Audio cue timing is staggered; the speech waveform opens after the script trace. Film movement pauses on frames and returns with easing. Cropped legacy labels were removed only from the adapted Meridian scene. The accessible data ledger includes primary language, public stars and forks of the seven selected repositories (not all account activity). No changes to original files or unrelated repositories.

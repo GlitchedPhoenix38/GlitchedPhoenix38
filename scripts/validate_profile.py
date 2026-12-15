@@ -3,7 +3,7 @@
 from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
-from refresh_activity import validate, render, DATA, ART
+from refresh_activity import validate, render, summary, DATA, ART, SUMMARY
 import json
 
 root = Path(__file__).resolve().parents[1]
@@ -24,12 +24,14 @@ for path in sorted(paths):
         if "@keyframes" in s:
             assert "prefers-reduced-motion" in s, path
         ids = {e.get("id") for e in x.iter() if e.get("id")}
-        assert set(re.findall(r'url\(#([^)]*)\)', s)).issubset(ids), path
-for f in sorted((root/"assets").rglob("*.svg")):
+        internal = set(re.findall(r'url\(#([^)]*)\)', s)) | set(re.findall(r'(?:xlink:)?href="#([^"]+)"', s))
+        assert internal.issubset(ids), path
+for f in sorted(list((root/"assets").rglob("*.svg")) + list((root/"previews").rglob("*.svg"))):
     ET.parse(f)
 snapshot = json.loads(DATA.read_text())
 validate(snapshot)
 assert ART.read_text() == render(snapshot), "Regenerate activity art with --offline"
+assert SUMMARY.read_text() == summary(snapshot), "Regenerate activity summary with --offline"
 assert total < 2_000_000, total
 print(f"{len(paths)} local README assets; {total:,} bytes including all alternate hero variants")
 print("SVG XML, references, reduced-motion definitions and snapshot consistency passed.")

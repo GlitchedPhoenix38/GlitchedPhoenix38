@@ -29,3 +29,7 @@ Reviewed README sources/excerpts for pretty-github, HsiaoJ0629, VKRT-HTML-to-Ove
 
 ## Concept decisions
 Three actual SVG studies are under previews/. A uses the existing bird and asymmetry, B prioritizes a functional audio flow, C is an explicitly empty data layout (not fake contributions). The chosen hero is A with project-level B diagrams. Keep the old artwork intact. Remove generic cards, duplicate visuals, fake system labels and arbitrary glowing effects. Do not add decorative motion without a story.
+
+
+## Additional verification and polish
+Read [SVGator's motion design basics](https://www.svgator.com/blog/motion-design-basics-guide/) and [Miranda's portfolio](https://www.niccolomiranda.com/) alongside the [2021 award evaluation](https://www.globalwebdesignawards.com/sites/miranda-paper-portfolio). Easing, secondary action and clear staging inform the refined cue sequence, film holds and phoenix follow-through. Editorial hierarchy remains the primary design choice. GitHub's [profile documentation](https://docs.github.com/en/account-and-profile/concepts/personal-profile) confirms that the README and native contribution history are different profile elements. All public demo URLs and live GitHub rendering were attempted through the browser lookup tool, but could not be accessed. No new external runtime dependency was introduced.

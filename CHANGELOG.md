@@ -11,3 +11,5 @@
 - Ultimate v1 checkpoint 4: local responsive and representative animation tests, corrected voice diagram route, anti-template QA notes, configured read-only preview CI and scheduled/manual refresh. No production changes.
 
 - Ultimate v1 checkpoint 5: verified reproducible activity generator and corrected representative browser preview; documented outstanding QA for draft review.
+
+- Checkpoint 6: TechPicks and shared-toolkit diagrams, improved sound and film timing, cleaned city crop, selected public repository metadata and expanded validation.

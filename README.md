@@ -43,15 +43,19 @@ I wanted to make voiceovers and subtitles without uploading my files. That's how
 
 **[Mustaqeem](https://github.com/GlitchedPhoenix38/terminal-ai-assistant)** — a voice assistant for Arch Linux. Local wake-word recognition, speech recognition and speech synthesis; a configurable reasoning provider or offline rule-based fallback.
 
+<a href="https://github.com/GlitchedPhoenix38/TechPicks"><img src="./assets/ultimate/techpicks.svg" width="100%" alt="An editorial layout study showing the same buying-guide content as desktop columns and a stacked phone layout."></a>
+
 **[TechPicks](https://github.com/GlitchedPhoenix38/TechPicks)** — a small responsive buying-guide website starter.
 
-The work connects Python speech tooling, JavaScript/Three.js games, TypeScript motion experiments and Linux systems. Cybersecurity is my study focus, not a claim of professional credentials.
+<img src="./assets/ultimate/toolkit.svg" width="100%" alt="Python connects to speech tools; JavaScript and TypeScript to games and motion; Linux to systems and cybersecurity studies.">
+
+The work connects Python speech tooling, JavaScript/Three.js games, TypeScript motion experiments and Linux systems.
 
 ## Work in the open
 
 <img src="./assets/generated/commit-skyline.svg" width="100%" alt="A skyline where each column represents the number of matching authored commits on a UTC date in seven selected public repositories, over the previous 30 complete days.">
 
-[Read the date range, counts and accessible data table](./data/PUBLIC-ACTIVITY.md). This is selected public default-branch commit activity, not my complete GitHub contribution calendar. No private activity is included.
+[Read the date range, counts, primary languages, stars, forks and accessible data table](./data/PUBLIC-ACTIVITY.md). This is selected public default-branch commit activity, not my complete GitHub contribution calendar. No private activity is included.
 
 [See my actual contribution calendar and repositories](https://github.com/GlitchedPhoenix38#year-list-container).
 

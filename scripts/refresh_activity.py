@@ -31,10 +31,12 @@ def fetch(today):
     end = today - dt.timedelta(days=1)
     days = {(start + dt.timedelta(days=i)).isoformat(): 0 for i in range(30)}
     repos = {}
+    metadata = {}
     for name in REPOS:
         meta = get(name)
         if meta.get("private") is not False or meta.get("visibility") != "public":
             raise RuntimeError("Expected public repository: " + name)
+        metadata[name] = {"language": meta.get("language"), "stars": meta["stargazers_count"], "forks": meta["forks_count"]}
         counts, seen = {}, set()
         for page in range(1, 11):
             items = get(name + "/commits", author=OWNER, sha=meta["default_branch"],
@@ -59,7 +61,8 @@ def fetch(today):
             raise RuntimeError("Page limit exceeded; preserve last known good data")
         repos[name] = counts
     return {"owner": OWNER, "from": start.isoformat(), "to": end.isoformat(),
-            "metric": METRIC, "repositories": repos, "days": days}
+            "metric": METRIC, "repositories": repos, "days": days,
+            "metadata_as_of": today.isoformat(), "metadata": metadata}
 
 def validate(s):
     start = dt.date.fromisoformat(s["from"])
@@ -68,6 +71,11 @@ def validate(s):
     expected = [(start + dt.timedelta(days=i)).isoformat() for i in range(30)]
     assert list(s["days"]) == expected
     assert set(s["repositories"]) == set(REPOS)
+    assert set(s["metadata"]) == set(REPOS)
+    dt.date.fromisoformat(s["metadata_as_of"])
+    for m in s["metadata"].values():
+        assert m["language"] is None or isinstance(m["language"], str)
+        assert all(type(m[k]) is int and m[k] >= 0 for k in ("stars", "forks"))
     for values in s["repositories"].values():
         assert all(d in s["days"] and type(n) is int and n >= 0 for d,n in values.items())
     for d,n in s["days"].items():
@@ -96,6 +104,11 @@ def summary(s):
     lines = ["# Selected public commit activity", "", f"UTC dates: {s['from']} to {s['to']}.",
              "", METRIC, "", "| Repository | Commit entries |", "| --- | ---: |"]
     lines += [f"| {name} | {sum(s['repositories'][name].values())} |" for name in REPOS]
+    lines += ["", f"Public metadata snapshot: {s['metadata_as_of']} (UTC). Primary language is GitHub repository metadata, not skill level or language bytes.", "", "| Repository | Primary language | Stars | Forks |", "| --- | --- | ---: | ---: |"]
+    for name in REPOS:
+        m = s["metadata"][name]
+        language = (m["language"] or "Not set").replace("|", "\\|")
+        lines.append(f"| {name} | {language} | {m['stars']} | {m['forks']} |")
     lines += ["", "| UTC date | Commit entries |", "| --- | ---: |"]
     lines += [f"| {d} | {n} |" for d,n in s["days"].items()]
     return "\n".join(lines)+"\n"
