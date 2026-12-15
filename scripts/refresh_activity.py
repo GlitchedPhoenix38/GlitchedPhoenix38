@@ -11,6 +11,8 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/public-activity.json"
 ART = ROOT / "assets/generated/commit-skyline.svg"
+STATIC_ART = ROOT / "assets/generated/commit-skyline-static.svg"
+STATIC_STYLE = "<style> *{animation:none!important;transition:none!important}.light,.transfer,.route{display:none!important} </style>"
 SUMMARY = ROOT / "data/PUBLIC-ACTIVITY.md"
 OWNER = "GlitchedPhoenix38"
 REPOS = ["money-heist","FizzScribe","Text-to-Audio","animation-explained","portfolio2.0","terminal-ai-assistant","TechPicks"]
@@ -121,7 +123,9 @@ def main():
     validate(s)
     art = render(s)
     ET.fromstring(art)
-    files = {DATA: json.dumps(s, indent=2)+"\n", ART: art, SUMMARY: summary(s)}
+    static_art = art.replace("</svg>", STATIC_STYLE + "</svg>")
+    ET.fromstring(static_art)
+    files = {DATA: json.dumps(s, indent=2)+"\n", ART: art, STATIC_ART: static_art, SUMMARY: summary(s)}
     # Fetch/validate all data before touching files. A failure aborts the workflow before push.
     for path,content in files.items():
         path.parent.mkdir(parents=True, exist_ok=True)

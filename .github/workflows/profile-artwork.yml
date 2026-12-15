@@ -27,9 +27,10 @@ jobs:
           persist-credentials: false
       - name: Validate and reproduce offline
         run: |
+          python3 scripts/static_artwork.py
           python3 scripts/validate_profile.py
           python3 scripts/refresh_activity.py --offline
-          git diff --exit-code -- data assets/generated
+          git diff --exit-code -- data assets/generated assets/static
   refresh:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
@@ -44,7 +45,7 @@ jobs:
           python3 scripts/validate_profile.py
       - name: Publish only changed generated files
         run: |
-          git add data/public-activity.json data/PUBLIC-ACTIVITY.md assets/generated/commit-skyline.svg
+          git add data/public-activity.json data/PUBLIC-ACTIVITY.md assets/generated/commit-skyline.svg assets/generated/commit-skyline-static.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
