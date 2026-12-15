@@ -18,3 +18,9 @@
 - Extended reference source review; built three concept studies and selected A/B hybrid.
 - Added four responsive/theme hero variants, a static hero, wide Meridian scene, original sound, cursor, film and voice diagrams, and single-column README. All new animated art includes CSS reduced-motion fallback.
 - No dynamic activity artwork or scheduled workflow yet. No actual browser or XML tests yet. Next: activity data, automation, QA, draft PR. 
+
+## Checkpoint 3 — public activity data
+- Previous checkpoint: a553baa21733d6ee376c4dd53562620e31f1279c.
+- Fetched seven public repos' author-filtered commit lists for 2026-11-15 to 2026-12-14: 18 matching entries, 3 active days. All seven responses below 100 entries; no truncation in initial snapshot.
+- Added generated skyline, accessible daily/repo tables, data snapshot, standard-library refresh script and validation script. Exact account-wide contribution data not available; no fake contribution numbers. Native GitHub calendar remains linked.
+- Next: validate generator, run browser/QA where possible, add approved-scope workflow on development branch, draft PR. No live automation yet.

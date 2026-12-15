@@ -18,3 +18,6 @@ Check XML, reference paths, size, safe external links, inspect static and animat
 
 ## Checkpoint 2
 Parent checkpoint: 0beceb0c7ca02396cc38518a22044c9189b80f43. Branch tip is the latest commit; use GitHub History to identify this checkpoint. Read PROFILE-DESIGN.md for the chosen editorial design and previews/ for alternatives. Visible art under assets/ultimate; all earlier assets intact. Source project descriptions verified. Next implement honest public activity data and validation, run browser tests if possible, update docs and create draft PR. Do not treat deployment URLs as tested; portfolio homepage and README differ. Main and backups unchanged.
+
+## Checkpoint 3
+Parent checkpoint: a553baa21733d6ee376c4dd53562620e31f1279c. Real public selected-repository activity snapshot committed, along with the standard-library scripts. Read data/PUBLIC-ACTIVITY.md for counts and date range. Use python scripts/refresh_activity.py --offline and python scripts/validate_profile.py from root. Future network refresh uses public REST, pagination, matching author and date; no tokens or private details stored. Workflow and QA remain open. Main and backups untouched.

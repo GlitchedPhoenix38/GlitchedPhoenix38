@@ -49,6 +49,10 @@ The work connects Python speech tooling, JavaScript/Three.js games, TypeScript m
 
 ## Work in the open
 
+<img src="./assets/generated/commit-skyline.svg" width="100%" alt="A skyline where each column represents the number of matching authored commits on a UTC date in seven selected public repositories, over the previous 30 complete days.">
+
+[Read the date range, counts and accessible data table](./data/PUBLIC-ACTIVITY.md). This is selected public default-branch commit activity, not my complete GitHub contribution calendar. No private activity is included.
+
 [See my actual contribution calendar and repositories](https://github.com/GlitchedPhoenix38#year-list-container).
 
 <details>

@@ -5,3 +5,5 @@
 - Ultimate v1 checkpoint 1: branch audit, timestamped backup, reference research and rollback/handoff notes. No production changes.
 
 - Ultimate v1 checkpoint 2: editorial hero with four theme/size variants, static fallback, three concept studies, project illustrations, rewritten README grounded in source projects. No original artwork deleted. No production changes.
+
+- Ultimate v1 checkpoint 3: generated public commit skyline (2026-11-15–2026-12-14), accessible tables, data and refresh/validation scripts. No production changes.

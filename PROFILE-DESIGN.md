@@ -9,4 +9,8 @@ Hero has desktop/mobile and dark/light variants via picture; embedded CSS suppor
 Public project READMEs and visibility checked on 2026-12-15. Demo URLs are documented by their repos, but live HTTP playback not yet verified. The portfolio README and repository homepage disagree on deployment URL, so link to source until verified. TechPicks is accurately described as a starter.
 
 ## Safety
-No production changes. See ROLLBACK.md. Original assets and previous redesign files remain in Git. No new external service. No deployment. Live activity generation is pending. QA pending; do not merge until approved and tested.
+No production changes. See ROLLBACK.md. Original assets and previous redesign files remain in Git. No new external service. No deployment. A scoped commit skyline uses real public REST data. The complete GitHub contribution calendar was not available through the connector; the native profile link remains. QA pending; do not merge until approved and tested.
+
+
+## Data art
+The animated skyline is a 30-day UTC snapshot of commit entries returned by the API for the seven named public repos, filtered by matching GitHub author and author date. The bar heights share a linear scale; zero days are baseline marks. The moving line reads across the days without altering the data. This is not a contribution-count or streak claim. Data and accessible tables are in data/. The generator uses anonymous public REST requests, stores only counts, validates before replacing files, and preserves the last published data on errors. No PAT needed. Run `python scripts/refresh_activity.py --offline` to reproduce and `python scripts/validate_profile.py` to validate.
