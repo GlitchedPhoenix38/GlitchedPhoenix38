@@ -31,3 +31,9 @@ No generic HUD, badges, artificial online state, invented qualifications, random
 ## Open QA gates
 
 Full GitHub-rendered profile and demo HTTP access unavailable from this environment; local file navigation blocked and GitHub DNS unavailable in the execution container. Used offline data-URI test harness instead. Complete visual playback and whole-profile responsive QA, visual tests for remaining assets, full contribution graph and scheduled refresh execution remain outstanding. Do not merge until Abdullah reviews the actual GitHub draft preview. The source-only statistics generator uses public REST without a token; if rate-limited it fails without publishing. No live deployment enabled.
+
+## Final representative local retest
+- Exact SHA match for corrected voice SVG (94997411a7599bfd34e879eef59a57f48c654c3c), snapshot JSON, generator source, regenerated skyline and accessible summary. Python generator reproduced all three committed generated files byte-for-byte; XML parsing succeeded for the generated art.
+- Repeated the local responsive harness (all eight widths, both themes) with corrected voice and actual activity skyline included; 16/16 combinations loaded without horizontal overflow and selected the expected hero variant. Checked computed animation changes and reduced-motion for representative hero desktop/mobile, pointer, corrected voice, and skyline; text bounding boxes remained inside the viewBoxes.
+- Inspected updated dark mobile screenshot: voice labels no longer crossed by the alternate route. Remaining small diagram labels on narrow screens are redundant with Markdown/alt descriptions. Local screenshots cover selected sections, not the full GitHub profile.
+- Branch comparison against main found no deleted files. Both backups and main verified unchanged. Preview workflow file successfully committed; GitHub reported zero workflow runs at time of query, so CI and scheduled execution are unverified. Production remains untouched.

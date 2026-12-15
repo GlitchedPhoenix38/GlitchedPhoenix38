@@ -31,3 +31,9 @@
 - Local Chromium tested actual hero variants and two project diagrams at eight viewports in two themes. Inspected screenshots, corrected voice line overlap. See QA.md.
 - Added read-only preview validation and daily/manual main-only refresh workflow. Pinned official checkout SHA verified against its Git commit metadata. Workflow execution not yet confirmed; no production merge.
 - Draft PR to be opened after checkpoint. Final GitHub playback, full visual audit and review remain open.
+
+## Checkpoint 5 — verified offline data and representative preview
+- Previous tip dd23220de2742e2cc8a1274f94898bff9687e6e9.
+- Verified exact repository blob SHA for generator, input, regenerated SVG, accessible summary and corrected voice. Offline regeneration matched all committed data outputs byte-for-byte.
+- Retested hero selection, voice, cursor, skyline at 16 viewport/theme combinations and representative motion/reduced motion; inspected updated mobile screenshot.
+- No workflow run reported yet. Draft PR is for visual review, not approval to merge. Remaining QA listed in QA.md.

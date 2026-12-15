@@ -24,3 +24,6 @@ Parent checkpoint: a553baa21733d6ee376c4dd53562620e31f1279c. Real public selecte
 
 ## Checkpoint 4
 Parent efaa377c779b10fa6df80be224fd8ac6de1eb875. Read QA.md for exact local tests and remaining checks. Daily workflow configured at .github/workflows/profile-artwork.yml: only main refresh can commit; preview job validates offline. If workflow upload or run is blocked, inspect permissions and record status, do not change production. Before final approval check actual GitHub branch preview at all widths, confirm remaining animations and demo URLs, ensure offline generator reproduces, and review contribution scope. Main and both backups must remain intact. Do not merge either PR without explicit approval.
+
+## Checkpoint 5
+Parent tip dd23220de2742e2cc8a1274f94898bff9687e6e9. Offline generator and representative local browser tests passed as detailed in QA.md. Draft review is the next step. GitHub renderer/playback for all sections, demo URL status and workflow runs are still unverified. Compare branch with main before merging and seek explicit approval. Do not delete backup or design branches.
