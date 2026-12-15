@@ -17,3 +17,7 @@ On GitHub, open the desired backup/experiment and inspect README.md and assets. 
 
 ## Automation
 If a refresh workflow is later merged, go to Actions, select the workflow, use its menu to disable it. Re-enable via the same menu only after review. A revert PR can remove the workflow and generated assets. Never delete backup branches, rewrite history, or force-push.
+
+
+## Ultimate preview and refresh files
+The current redesign is [draft PR #2](https://github.com/GlitchedPhoenix38/GlitchedPhoenix38/pull/2). Closing it before merge leaves main unchanged. The workflow writes only generated activity JSON, summary, and animated/static skyline assets on main. Disable Profile artwork in Actions if needed; revert the approved redesign PR to restore the earlier complete tree. Do not merge PR #1 by mistake.

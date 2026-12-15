@@ -43,3 +43,9 @@
 - Added TechPicks responsive editorial layout study and an animated shared-toolkit illustration of actual project relationships. Refined audio choreography, film transport timing, removed cropped off-canvas legacy labels from Meridian adaptation (original unchanged).
 - Selected project metadata now includes public primary language, stars and forks, refreshed using the same public REST requests. Snapshot checked 2026-12-15; no claims of skill proficiency or account-wide totals.
 - Expanded validator to verify internal hrefs, prototypes and accessible summary. Full local browser tests and final audit next; GitHub renderer and demo endpoints blocked by environment. PR #2 remains draft.
+
+## Checkpoint 7 — explicit accessibility fallback
+- Parent 4c893ba404c4eb434dda623658a9ffe447e76d47. Found reduced-motion propagation bug in embedded SVG images during actual pixel tests. Created 12 explicit static variants, added media-aware picture sources and a complete motion-free STATIC.md edition. Refresh script publishes both skyline versions; workflow validates reproducibility.
+
+## Checkpoint 8 — final local QA and review package
+- Parent efa9739266a2cce640dbad30f54ec0ebbd29b8c5. Whole-profile offline browser QA passed at 32 width/theme/motion combinations and all 24 sources passed XML, frame-change/static and text-bound checks. Actual embedded-image pixel test: 12 animated changed; 12 static remained unchanged. Final local screenshots reviewed; technical diagrams limited to native widths. Offline data regeneration matched the committed outputs. Raw initial art under 49 KB. See QA.md for limits. No live GitHub rendering, demo HTTP or workflow execution confirmed; no full account contribution claim. PR #2 review package, not production publication.

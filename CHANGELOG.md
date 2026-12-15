@@ -13,3 +13,6 @@
 - Ultimate v1 checkpoint 5: verified reproducible activity generator and corrected representative browser preview; documented outstanding QA for draft review.
 
 - Checkpoint 6: TechPicks and shared-toolkit diagrams, improved sound and film timing, cleaned city crop, selected public repository metadata and expanded validation.
+
+- Checkpoint 7: explicit static variants, full motion-free edition and refresh updates.
+- Checkpoint 8: final responsive/motion review, native-width illustrations, QA report and reproducible browser harness.

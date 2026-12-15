@@ -21,3 +21,7 @@ A daily 04:37 UTC refresh and manual dispatch are configured; only main may publ
 
 ## Final refinements
 TechPicks now has a compact responsive editorial layout study rather than another project dashboard. The shared-toolkit diagram shows project relationships, not fake skill scores. Audio cue timing is staggered; the speech waveform opens after the script trace. Film movement pauses on frames and returns with easing. Cropped legacy labels were removed only from the adapted Meridian scene. The accessible data ledger includes primary language, public stars and forks of the seven selected repositories (not all account activity). No changes to original files or unrelated repositories.
+
+
+## Accessibility and final review
+The embedded-image reduced-motion behavior observed in Chromium required explicit static picture alternatives. All artwork has a matching static copy; STATIC.md provides a guaranteed static source path independent of preference. Refresh regenerates both skyline versions. Secondary artwork uses its native width on desktop rather than stretching every diagram to the hero width. Full local review is documented in QA.md. Actual GitHub-hosted rendering, demo HTTP and workflow execution remain external checks; no merge without explicit approval.

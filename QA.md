@@ -1,39 +1,33 @@
-# Design and QA audit
+# Final design and QA audit — Field Notes from Meridian
 
-## Design decisions
+## Editorial direction and anti-template audit
+The design uses original emerald phoenix and Meridian art, a warm ink/paper palette, calm serif typography and real project stories. No invented system status, decorative badges, generic HUD, artificial streaks, neon overlays, stock illustrations, or random particles. The hero and city lead at full width; smaller technical figures retain their native maximum widths on desktop and scale on mobile, reducing unnecessary scrolling. Every essential project description and link remains native Markdown.
 
-The original brief required originality rather than an amalgam of reference profiles. Chosen direction: Field Notes from Meridian, an editorial opening with original emerald bird and a warm ink/paper palette. It is intentionally not a fake futuristic OS.
+| Section | Decision and audit |
+| --- | --- |
+| Hero | Original detailed bird adapted to an editorial composition, wing/tail follow-through and one typography entrance. Four theme/size variants. Static version remains complete. |
+| Meridian | Wide city scene and purposeful scarf, birds and haze motion, based on the user's existing art. Off-canvas legacy labels removed; original file untouched. |
+| Sound | Two inverse real workflows in one illustration; staggered subtitle cues and script-to-speech waveform expansion. Avoids duplicate cards. |
+| Cursor | Magnetic pointer/target study, with a native link to the real lab; never claims image-level interactivity. |
+| Film | Eased frame transport and holds illustrate scroll scrubbing; not represented as real site footage. |
+| Voice | Concrete Mustaqeem speech pipeline with local/offline details; corrected alternate route to avoid crossing labels. |
+| TechPicks | A compact desktop/mobile editorial reflow study, not a fake screenshot or review. |
+| Toolkit | Three actual project/technology connections, not invented skills or telemetry. |
+| Activity | Date-based selected-public-commit skyline with honest scope, accessible daily and repository tables, primary-language/stars/forks ledger. Native full contribution calendar linked. |
 
-| Section | Anti-template decision | Audit |
-| --- | --- | --- |
-| Hero | Reuse original detailed bird; restrained serif typography; asymmetrical desktop and vertical mobile variant. | Local light desktop and dark mobile stills inspected; meaningful static state. |
-| Meridian | Existing city art cropped to a wide illustration rather than another identical card. | Original scene preserved; source checked; browser playback not yet tested. |
-| Sound | Illustrate actual opposite workflows with waveform, timing cues and script; avoid stats or generic badge rows. | Source structurally checked; browser playback not yet tested. |
-| Cursor | Pointer/target choreography, not a fake interactive control. | Local Chromium motion and reduced-motion behavior verified; still inspected. |
-| Film | The moving frames represent a scroll-scrub sequence; explicitly not actual portfolio footage. | Source structurally checked; browser playback not yet tested. |
-| Voice | Simple, meaningful speech pipeline; correct route after visual review to avoid crossing labels. | Local Chromium initial version rendered and animated; corrected source to be retested. |
-| Activity | Actual dated public commit entries drive skyline heights; no invented streaks or counts. | Data from seven public repository endpoints; source checked; exact full-profile contribution graph unavailable. |
+## Executed checks — 2026-12-15
+- Main and both backups verified at original production SHA; existing experiment and original assets retained.
+- Seven featured repository metadata and README sources verified public; public commit endpoint results: 18 matching entries, three active days (2026-11-15 through 2026-12-14 UTC). Metadata snapshot 2026-12-15. Counts are selected default-branch entries, not full account contributions.
+- Exact Git blob SHA matches for the full README and all visible animated/static image sources reconstructed locally; final README layout and image sources tested in the offline Chromium harness. All 24 image sources parsed as XML, and every visible SVG text bounding box remained inside its viewBox. Earlier source checks passed on the prototype and preserved artwork inventory.
+- Whole README rendered using actual repository SVG data URIs and a local Markdown renderer: 320, 375, 390, 430, 768, 1024, 1440 and 1920 px; light/dark; ordinary and reduced motion. All 32 combinations loaded nine visible images, selected the expected hero and animated/static sources, had descriptive alt text and no horizontal overflow. Final four full-page screenshots produced and inspected at 390 and 1440 px; this is a local approximation of GitHub's content column, not a live GitHub screenshot.
+- Sampled four deterministic animation phases for each of 12 animated sources. All changed visually; all 12 explicit static sources stayed unchanged. All text stayed within the SVG bounds and reduced motion disabled inline CSS animations.
+- Image-embedding test caught a real issue: Chromium did not propagate the emulated reduced-motion preference inside SVG image documents. Added explicit picture sources for every asset, and a complete STATIC.md fallback that is static regardless of visitor preference. Repeated responsive tests and tested all 24 files as actual embedded images at 0, 3.2 and 6.4 seconds in normal-motion mode: exactly the 12 animated images changed pixels; all 12 static images remained pixel-identical. This is evidence of playback and static behavior, not a proof of every frame or browser engine.
+- Reproduced the activity JSON, animated skyline, accessible summary and static skyline offline; SHA checks matched the committed generated files. Generator and validation scripts use standard library only. Source-based validator also checks local images, IDs and budget.
+- Raw image payload: at most 47,570 bytes for an animated view, 48,623 bytes for a static view; all 24 alternative sources together 150,416 bytes (excluding HTTP and GitHub chrome). Well below 2 MB target. No external image service.
+- Reviewed actual final light/dark mobile/desktop stills. Reduced secondary diagram widths on desktop; mobile stays within its column. No cropped visible text, duplicated project cards or fake stats. Some diagram captions are small at 320 px but have redundant native text or alt descriptions. Added motion-free link at the top.
 
-No generic HUD, badges, artificial online state, invented qualifications, random particles, glowing dividers or duplicated project cards. TechPicks remains a concise text entry rather than adding decoration for its own sake. Essential descriptions are Markdown. Mobile diagrams have small nonessential in-image labels; the surrounding text explains their meaning.
-
-## Tests executed
-
-- Confirmed main and both backup refs at original production commit prior to editing.
-- Confirmed seven featured repositories public/unarchived and read their README sources.
-- Checked ten README image sources against the Git tree; all existed. Initial image payload from tree sizes ~43.5 KB for one hero variant plus other images; all alternate hero sources combined ~70.5 KB before the small voice adjustment. This excludes Markdown, GitHub chrome and HTTP overhead.
-- Source tag balance, internal URL/ID references, script/external-source absence and reduced-motion declarations checked for 14 new/prototype SVGs. This is a structural check, not a full XML parser for every asset.
-- Exact Git blob hashes matched for all four locally reconstructed hero variants, cursor and original voice SVGs. Parsed those six files with Python XML parser.
-- Offline Chromium harness using actual hero variants plus cursor and voice illustration: 320, 375, 390, 430, 768, 1024, 1440, 1920 px, both themes. Correct picture source selected, images loaded and no horizontal overflow in 16 combinations.
-- Chromium inline SVG computed styles changed over time for hero (desktop light and mobile dark), pointer and voice route; reduced-motion setting disabled those animations; text bounding boxes within each viewBox. This verifies representative motion, not every entire loop or actual GitHub-rendered animation.
-- Inspected light desktop and dark mobile screenshots. Noticed voice route crossing labels; corrected route between label positions.
-- Public author-filtered commit API responses for Nov 15–Dec 14 UTC had 18 matching entries over 3 days, each repo under the first 100 results.
-
-## Open QA gates
-
-Full GitHub-rendered profile and demo HTTP access unavailable from this environment; local file navigation blocked and GitHub DNS unavailable in the execution container. Used offline data-URI test harness instead. Complete visual playback and whole-profile responsive QA, visual tests for remaining assets, full contribution graph and scheduled refresh execution remain outstanding. Do not merge until Abdullah reviews the actual GitHub draft preview. The source-only statistics generator uses public REST without a token; if rate-limited it fails without publishing. No live deployment enabled.
-
-## Final representative local retest
-- Exact SHA match for corrected voice SVG (94997411a7599bfd34e879eef59a57f48c654c3c), snapshot JSON, generator source, regenerated skyline and accessible summary. Python generator reproduced all three committed generated files byte-for-byte; XML parsing succeeded for the generated art.
-- Repeated the local responsive harness (all eight widths, both themes) with corrected voice and actual activity skyline included; 16/16 combinations loaded without horizontal overflow and selected the expected hero variant. Checked computed animation changes and reduced-motion for representative hero desktop/mobile, pointer, corrected voice, and skyline; text bounding boxes remained inside the viewBoxes.
-- Inspected updated dark mobile screenshot: voice labels no longer crossed by the alternate route. Remaining small diagram labels on narrow screens are redundant with Markdown/alt descriptions. Local screenshots cover selected sections, not the full GitHub profile.
-- Branch comparison against main found no deleted files. Both backups and main verified unchanged. Preview workflow file successfully committed; GitHub reported zero workflow runs at time of query, so CI and scheduled execution are unverified. Production remains untouched.
+## Remaining external verification (not claimed passed)
+- GitHub-rendered profile, GitHub sanitizer/picture behavior, other browser engines, and actual live demo pages cannot be reached from available browser/network environment. The demo URLs are documented in project sources; portfolio deployment URL conflict remains, so link to the verified repository instead. The local preview is not the actual site.
+- Full GitHub contribution calendar unavailable through connector/browser; use native calendar link rather than reconstructing private/unknown activity. No fake counts.
+- Scheduled/manual refresh cannot be live-tested before merge; preview workflow configured, but no run reported yet. Run the read-only preview check when GitHub exposes it. Main write job is gated to schedule/manual dispatch on main; no credentials embedded, pinned checkout, non-force push, validated changes only. Public REST errors fail without publishing.
+- PR #2 is a draft for review. User approval is required before merge. PR #1 remains unchanged.
