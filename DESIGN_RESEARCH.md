@@ -23,3 +23,9 @@ B. Workbench — paper/ink diagrams of actual software pipelines; no fake boot l
 C. Night atlas — constellations derived from real contribution dates; no fake stars/data.
 
 Preference: A with the functional diagrams of B, and C only if real data can drive it. Typography, story and artwork first; no gratuitous badges, glows, floating shapes or duplicate cards.
+
+## Extended source review (checkpoint 2)
+Reviewed README sources/excerpts for pretty-github, HsiaoJ0629, VKRT-HTML-to-Overview, Het161, animated-github-profile, ryme.md, svg-readme, ascii-profile-kit, snk, contribution-fx, pacman-contribution-graph, github-profile-3d-contrib, metrics, github-profile-summary-cards, github-cool-readme and live-readme. github-readme-stats README fetch returned 404; no dependency on it. These suggest self-hosted SVG, browser export only where necessary, and real data-driven graphics instead of generic games. We intentionally use no third-party template or art. SVGator's motion design basics and easing guidance support lagging secondary motion and meaningful transition curves; Miranda's paper portfolio supports an editorial material metaphor. GitHub docs distinguish visible private contribution counts from public repository activity. Rendered reference animation playback remains unverified.
+
+## Concept decisions
+Three actual SVG studies are under previews/. A uses the existing bird and asymmetry, B prioritizes a functional audio flow, C is an explicitly empty data layout (not fake contributions). The chosen hero is A with project-level B diagrams. Keep the old artwork intact. Remove generic cards, duplicate visuals, fake system labels and arbitrary glowing effects. Do not add decorative motion without a story.

@@ -1,55 +1,59 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/ultimate/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="./assets/ultimate/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/ultimate/hero-dark.svg">
+  <img src="./assets/ultimate/hero-light.svg" width="100%" alt="Abdullah — GlitchedPhoenix38. An emerald phoenix in flight. Games, sound and systems.">
+</picture>
 
-<img src="./assets/phoenix.svg" width="100%" alt="An emerald phoenix flies over a city at sunset — GlitchedPhoenix38">
+Hey, I'm **Abdullah**. I'm studying computer science and engineering with a focus on cybersecurity. I build browser games, local AI tools and interfaces that are fun to explore.
 
-<img src="./assets/rebirth/identity.svg" width="100%" alt="Abdullah — computer science and engineering student focused on cybersecurity, local AI and browser games">
+I wanted to make voiceovers and subtitles without uploading my files. That's how two of my projects started. I also enjoy finding out how things work under the hood, especially on Linux.
 
-[Portfolio](https://glitchedphoenix38.github.io/portfolio2.0/) · [All repositories](https://github.com/GlitchedPhoenix38?tab=repositories) · [GitHub activity](https://github.com/GlitchedPhoenix38#year-list-container)
+[All repositories](https://github.com/GlitchedPhoenix38?tab=repositories) · [GitHub activity](https://github.com/GlitchedPhoenix38#year-list-container) · [Portfolio source](https://github.com/GlitchedPhoenix38/portfolio2.0)
 
-</div>
+## Steal back the sunrise
 
-I enjoy building software that makes complicated things simpler: local speech tools, interactive browser games, creative interfaces and Linux utilities. I'm studying computer science and engineering with a focus on cybersecurity, and I learn by turning ideas into working projects.
+<a href="https://github.com/GlitchedPhoenix38/money-heist"><img src="./assets/ultimate/meridian.svg" width="100%" alt="Illustration of Meridian City at dusk, with a character on a rooftop and a scarf moving in the wind."></a>
 
-<img src="./assets/rebirth/ecosystem.svg" width="100%" alt="Developer ecosystem: Python speech tools; JavaScript and Three.js games; TypeScript motion interfaces; Linux and cybersecurity studies">
+**[The Grand Heist](https://github.com/GlitchedPhoenix38/money-heist)** — a single-player Three.js and Rapier game. Explore Meridian City and help Wren recover its lost sunrise. The first mission's timer only affects the optional bonus, so you can take your time with the puzzles.
 
-## 03 / Selected work
+[Game repository](https://github.com/GlitchedPhoenix38/money-heist) · [Play on desktop](https://money-heist-nu.vercel.app/)
 
-<p align="center">
-  <a href="https://github.com/GlitchedPhoenix38/money-heist"><img src="./assets/meridian.svg" width="32%" alt="The Grand Heist — illustrated city"></a>
-  <a href="https://github.com/GlitchedPhoenix38/FizzScribe"><img src="./assets/fizzscribe.svg" width="32%" alt="FizzScribe — illustrated transcription"></a>
-  <a href="https://glitchedphoenix38.github.io/animation-explained/cursor-lab/"><img src="./assets/cursor.svg" width="32%" alt="Cursor Lab — illustrated motion experiments"></a>
-</p>
+## Make sound useful
 
-<p align="center">
-  <a href="https://github.com/GlitchedPhoenix38/money-heist"><img src="./assets/rebirth/heist.svg" width="48%" alt="The Grand Heist — Explore Meridian City"></a>
-  <a href="https://github.com/GlitchedPhoenix38/FizzScribe"><img src="./assets/rebirth/fizz.svg" width="48%" alt="FizzScribe — Audio into timed subtitles"></a>
-  <br>
-  <a href="https://github.com/GlitchedPhoenix38/Text-to-Audio"><img src="./assets/rebirth/audio.svg" width="48%" alt="Text-to-Audio Studio — Scripts into spoken audio"></a>
-  <a href="https://github.com/GlitchedPhoenix38/animation-explained"><img src="./assets/rebirth/cursor.svg" width="48%" alt="Cursor Lab — Magnetic motion & trails"></a>
-  <br>
-  <a href="https://github.com/GlitchedPhoenix38/portfolio2.0"><img src="./assets/rebirth/portfolio.svg" width="48%" alt="Portfolio — Scroll-driven animation"></a>
-  <a href="https://github.com/GlitchedPhoenix38/terminal-ai-assistant"><img src="./assets/rebirth/terminal.svg" width="48%" alt="Mustaqeem — AI in the terminal"></a>
-  <br>
-</p>
+<img src="./assets/ultimate/sound.svg" width="100%" alt="Illustration of the two opposite audio workflows: a waveform becomes subtitle segments, and a script becomes speech.">
 
-- **[The Grand Heist](https://github.com/GlitchedPhoenix38/money-heist)** — a Three.js game set in Meridian City; the first mission's timer affects the bonus, not the ability to solve puzzles. [Play](https://money-heist-nu.vercel.app/)
-- **[FizzScribe](https://github.com/GlitchedPhoenix38/FizzScribe)** and **[Text-to-Audio Studio](https://github.com/GlitchedPhoenix38/Text-to-Audio)** — speech-to-text and text-to-speech tools, created to make media workflows easier.
-- **[Cursor Lab](https://glitchedphoenix38.github.io/animation-explained/cursor-lab/)** — explore magnetic pointer motion and light trails.
-- **[Portfolio](https://glitchedphoenix38.github.io/portfolio2.0/)** — scroll through a 483-frame animation; take control from autoplay using the scroll wheel.
-- **[Mustaqeem](https://github.com/GlitchedPhoenix38/terminal-ai-assistant)** — Python terminal AI assistant for Linux.
-- **[TechPicks](https://github.com/GlitchedPhoenix38/TechPicks)** — technology buying guides.
+**[FizzScribe](https://github.com/GlitchedPhoenix38/FizzScribe)** — transcribe recordings locally with faster-whisper, edit timed transcripts and export TXT, SRT or WebVTT. Python · Gradio.
 
-<img src="./assets/rebirth/index.svg" width="100%" alt="Selected public projects as of December 15, 2026: 3 Python, 2 TypeScript, 1 JavaScript, 1 HTML">
+**[Text-to-Audio Studio](https://github.com/GlitchedPhoenix38/Text-to-Audio)** — turn scripts into local narration with a FastAPI backend and web interface. The project supports long-script chunking and WAV generation.
 
-[See current repositories and activity on GitHub](https://github.com/GlitchedPhoenix38?tab=repositories)
+## Motion experiments
+
+<a href="https://github.com/GlitchedPhoenix38/animation-explained"><img src="./assets/ultimate/cursor.svg" width="100%" alt="An illustrated pointer follows a curve and a magnetic target follows it. This is a pre-authored motion study, not a live interactive widget."></a>
+
+**[Cursor Lab](https://github.com/GlitchedPhoenix38/animation-explained)** — explore spotlight, magnetic movement, motion trails and crosshairs. [Try the playground](https://glitchedphoenix38.github.io/animation-explained/cursor-lab/).
+
+<a href="https://github.com/GlitchedPhoenix38/portfolio2.0"><img src="./assets/ultimate/film.svg" width="100%" alt="An illustrated filmstrip moves through a fixed viewing aperture, demonstrating the idea of scroll-controlled animation."></a>
+
+**[Developer portfolio](https://github.com/GlitchedPhoenix38/portfolio2.0)** — a scroll-controlled image sequence alongside project and engineering notes. The filmstrip above is an original motion study, not a recording of the site.
+
+## Under the hood
+
+<a href="https://github.com/GlitchedPhoenix38/terminal-ai-assistant"><img src="./assets/ultimate/voice.svg" width="100%" alt="Mustaqeem's conceptual speech pipeline: wake word, transcription, reasoning with offline fallback, spoken reply."></a>
+
+**[Mustaqeem](https://github.com/GlitchedPhoenix38/terminal-ai-assistant)** — a voice assistant for Arch Linux. Local wake-word recognition, speech recognition and speech synthesis; a configurable reasoning provider or offline rule-based fallback.
+
+**[TechPicks](https://github.com/GlitchedPhoenix38/TechPicks)** — a small responsive buying-guide website starter.
+
+The work connects Python speech tooling, JavaScript/Three.js games, TypeScript motion experiments and Linux systems. Cybersecurity is my study focus, not a claim of professional credentials.
+
+## Work in the open
+
+[See my actual contribution calendar and repositories](https://github.com/GlitchedPhoenix38#year-list-container).
 
 <details>
-<summary>About this profile's design</summary>
+<summary>About the artwork and motion</summary>
 
-Original Phoenix artwork and new self-contained SVG animations. The graphics use CSS animation, with reduced-motion support in the new assets. Project links are native GitHub links, not embedded scripts. The project index is a dated snapshot, not a live statistics feed.
-
-Design inspiration: [wildanniam](https://github.com/wildanniam), [pedrocatalao](https://github.com/pedrocatalao), [Jenesyx](https://github.com/Jenesyx), [andriidrok1](https://github.com/andriidrok1), [aw-snap](https://github.com/aw-snap), [13rianVargas](https://github.com/13rianVargas) and [moiz-codez](https://github.com/moiz-codez). Artwork and layout are original to this profile.
+The original phoenix and Meridian city illustration have been adapted into an editorial opening and a wide scene; the original files and the previous redesign are preserved. The other diagrams are illustrative, not live interface recordings. All visible text and links remain readable with motion disabled. [Static hero](./assets/ultimate/hero-static.svg) · [Design notes](./PROFILE-DESIGN.md)
 
 </details>
-
-<img src="./assets/rebirth/footer.svg" width="100%" alt="GlitchedPhoenix38 — keep building">

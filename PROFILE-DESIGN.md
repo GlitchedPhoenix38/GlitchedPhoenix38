@@ -1,7 +1,12 @@
-# Phoenix: Rebirth Protocol
+# Field Notes from Meridian
 
-Original backup: branch `backup/profile-before-rebirth`, commit `a816e24448e26d3479fcce2a558083a90a9d85fd`.
+The previous dashboard was replaced with an editorial profile: warm paper, forest ink, asymmetrical typography, retained original phoenix artwork and a cropped Meridian scene. The original bird path groups are reused rather than replaced. Five new SVG scenes have distinct storytelling: flight, sound processing, magnetic cursor, film transport, voice pipeline. Typography uses system Georgia/Arial; no embedded fonts, remote image calls, fake telemetry or copied art.
 
-The redesign preserves the original SVG assets and only replaces README.md and adds new assets under assets/rebirth. Before merge, close the pull request to discard the design. After merge, use GitHub's Revert button on the merged pull request, then merge the resulting revert PR. Alternatively restore the original README from the backup branch; the original assets are unchanged.
+Hero has desktop/mobile and dark/light variants via picture; embedded CSS supports reduced motion, with a separate static hero. All essential project information is native Markdown. Single-column images avoid fixed narrow-screen columns. The film and cursor illustrations are demonstrations of concepts, not live interactions.
 
-Design reference: responsive presentation (wildanniam), statistic cards (pedrocatalao), terminal identity (Jenesyx), compact ASCII-inspired layout (andriidrok1), dynamic visuals (aw-snap), unified palette (13rianVargas), and ecosystem maps (moiz-codez). No third-party scripts, API tokens or external image services are used. The index is an explicitly dated snapshot of the seven selected public repositories, not all repos; refresh manually if project choices change. No private project data is included. CSS animations may differ by viewer; static content remains legible. The original art is preserved unchanged. New graphics respect reduced-motion preferences when supported.
+[Concept A](previews/concept-a.svg), [Concept B](previews/concept-b.svg), [Concept C](previews/concept-c.svg) are runnable SVG studies; choose A, borrow functional diagrams from B, reserve C for real activity data.
+
+Public project READMEs and visibility checked on 2026-12-15. Demo URLs are documented by their repos, but live HTTP playback not yet verified. The portfolio README and repository homepage disagree on deployment URL, so link to source until verified. TechPicks is accurately described as a starter.
+
+## Safety
+No production changes. See ROLLBACK.md. Original assets and previous redesign files remain in Git. No new external service. No deployment. Live activity generation is pending. QA pending; do not merge until approved and tested.

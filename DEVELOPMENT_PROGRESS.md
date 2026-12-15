@@ -9,3 +9,12 @@
 - No production changes. Next: inspect source art, verify projects, implement concept prototypes and select layout.
 - Actual browser playback, responsive tests, automation and contribution data not yet verified.
 - Checkpoint commit: see this file's GitHub History (a commit cannot contain its own SHA). Starting parent: `0abeb4250e89814d73fb1d9465d1754620d5bc19`.
+
+
+## Checkpoint 2 — editorial art and project stories
+- Previous checkpoint: 0beceb0c7ca02396cc38518a22044c9189b80f43.
+- Inspected source characteristics of all 14 existing SVG assets; preserved all originals.
+- Confirmed seven featured repos are public, unarchived; read their README sources. Corrected claims around local transcription, configured reasoning provider, starter website and portfolio URL ambiguity.
+- Extended reference source review; built three concept studies and selected A/B hybrid.
+- Added four responsive/theme hero variants, a static hero, wide Meridian scene, original sound, cursor, film and voice diagrams, and single-column README. All new animated art includes CSS reduced-motion fallback.
+- No dynamic activity artwork or scheduled workflow yet. No actual browser or XML tests yet. Next: activity data, automation, QA, draft PR. 

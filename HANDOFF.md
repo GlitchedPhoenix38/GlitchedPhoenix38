@@ -14,3 +14,7 @@ Audit and reference source research done; no redesign assets added yet. Choose f
 
 ## Tests
 Check XML, reference paths, size, safe external links, inspect static and animated renders at specified widths and themes, confirm reduced motion; document any missing tests. Do not publish private information.
+
+
+## Checkpoint 2
+Parent checkpoint: 0beceb0c7ca02396cc38518a22044c9189b80f43. Branch tip is the latest commit; use GitHub History to identify this checkpoint. Read PROFILE-DESIGN.md for the chosen editorial design and previews/ for alternatives. Visible art under assets/ultimate; all earlier assets intact. Source project descriptions verified. Next implement honest public activity data and validation, run browser tests if possible, update docs and create draft PR. Do not treat deployment URLs as tested; portfolio homepage and README differ. Main and backups unchanged.
